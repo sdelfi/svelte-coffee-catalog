@@ -17,7 +17,7 @@
     "deploy": "gh-pages -d build"
   },
   "devDependencies": {
-    "@babel/core": "7.23.6",
+    "@babel/core": "7.29.6",
     "@babel/preset-env": "7.23.6",
     "@egjs/svelte-conveyer": "1.7.1",
     "@tsconfig/svelte": "5.0.2",
